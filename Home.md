@@ -2,47 +2,16 @@
 
 Sejarah Pengembangan :
 
-Sistem Informasi Menejemen Rumah Sakit KhanzaHMS atau disingkat SIMRS Khanza adalah software rumah sakit, software rekam medis, rekam medis elektronik yang bersifat 100 % free/gratis dan sudah digunakan di lebih dari 100 rumah sakit di indonesia. Antara lain :
+Sistem Informasi Menejemen Rumah Sakit KhanzaHMS atau disingkat SIMRS Khanza adalah software rumah sakit, software rekam medis, rekam medis elektronik yang bersifat 100 % free/gratis dan sudah digunakan di lebih dari 100 rumah sakit di indonesia. Dinas Kesehatan provinsi DKI Jakarta Khususnya RSUD Kelas D menggunakan SIMRS ini sebagai keseragaman SIMRS di lingkungan RSUD Kelas D, RSUD Kelas D yang telah menggunakan Antara Lain :
 
-    RS Amal Sehat, Slogohimo, Wonogiri, Jawa Tengah
-    RS Kia Sadewa, Babarsari Yogyakarta
-    RS Permata Medika Kebumen, Jawa Tengah
-    RS Islam Purwokerto, Jawa Tengah
-    RS Mutiara Hati, Pring Sewu, Lampung
-    RS Pelita Insani Martapura, Kalimantan Selatan
-    Klinik Azizah Kota Metro, Lampung
-    RS Cira Husada, Pangkalan Bun, Kalimantan Tengah
-    RS Simpangan Depok , Depok, Jawa Barat
-    RSUD Indramayu , Indramayu, Jawa Barat
-    RS Permata Husada Bantul, Yogyakarta
-    RS Arvita Bunda Maguwo Sleman, Yogyakarta
-    Klinik Annisa Kaliurang, Sleman Yogyakarta
-    Klinik Panasea Madiun, Jawa Timur
-    RS Islam Kalitidu Bojonegoro, Jawa Timur
-    Klinik ANS Kalitidu Bojonegoro, Jawa Timur
-    RS Juanda Kuningan, Jawa Barat
-    RJ Jeumpa Pontianak, Kalimantan Barat
-    RS Permata Bunda Ketapang, Kalimantan Barat
-    RS Balikapapan Baru Balikpapan, Kalimantan Timur
-    RSUD Damanhuri Hulu Sungai Tengah, Kalimantan Selatan
-    RS Aviciena Medika Martapura, Kalimantan Selatan
-    RSUD Pringsewu, Lampung
-    RSUD Sukadana Lampung Timur, Lampung
-    RS PKU Muhammadiyah Jatinom, Klaten, Jawa Tengah,
-    RSI Bontang, Kalimantan Timur.
-    RSI Namira, Lombok Timur, NTB
-    RS Prof Mulyanto, NTB
-    Klinik Kuncup Ceria, Mojokerto, Jawa Timur
-    RS Prima Medika, Tulung Agung, Jawa Timur
-    Klinik Ngudi Waras, Karanganyar, Jawa Tengah,
-    RS Bhayangkara, Nganjuk Jawa Timur
-    RS UNS, Surakarta, Jawa Tengah
-    RSUD KLU, Lombok, NTB
-    RSI Magelang, Jawa Tengah
-    RSI Al Ihklas, Pemalang, Jawa Tengah
-    RS Mutiara Bunda Cilegon, Banten
-    RS Pertama Serdang Serang, Banten
-    dll
+    RSUD Ciracas
+    RSUD Kemayoran
+    RSUD Kalideres
+    RSUD Kramat Jati
+    RSUD Jagakarsa
+    RSUD Matraman
+    DLL
+
 
 Software ini dikembangkan sejak tahun 2010 di RS Sadewa Yogyakarta, kemudian tahun 2013 dirilis sebagai aplikasi free dan mulai digunakan di banyak rumah sakit. Kenapa bersifat free? Karena aplikasi ini sebagai solidaritas karena seringnya rumah sakit gagal implementasi dalam penggunaan SIMRS entah karena faktor vendor atau faktor orang IT dalam rumah sakit sendiri. Untuk itu para pengguna SIMRS ini memiliki forum sendiri di Social Media Telegram khusus Rumah Sakit yang sudah menggunakan, dan untuk orang umum/awam yang ingin belajar bisa ke forum SIMRS KhanzaHMS di facebook. Adanya forum sebagai wadah memudahkan dalam proses implementasi dan tukar informasi maupun pengalaman selama proses penggunaan SIMRS.
 
